@@ -106,7 +106,7 @@ body {
 
 
 .section1 {
-    background: #f3f0fc;
+    background: #F5F4FF;
     padding: 40px 20px 48px;
 }
 
@@ -207,7 +207,67 @@ body {
     height: auto;
 }
 
+.section2 {
+    background: #F5F4FF;
+    padding: 56px 20px 64px;
+}
 
+.section2 h2 {
+    max-width: 820px;
+    margin: 0 auto 44px;
+    text-align: center;
+    font-size: 34px;
+    line-height: 1.25;
+    font-weight: 500;
+    color: #2b2b30;
+}
+
+.w1 {
+    max-width: 1160px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.w2 img {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: auto;
+}
+
+.w3 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 520px;
+}
+
+.w4,
+.w7 {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #3a3a40;
+}
+
+.w5 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.w6 {
+    background: white;
+    border-radius: 18px;
+    padding: 20px 18px;
+    font-size: 13px;
+    line-height: 1.45;
+    color: #6c6a7a;
+    box-shadow: 0 6px 20px rgba(91, 70, 246, 0.04);
+}
 
 @media (max-width: 500px) {
     .he {
@@ -324,5 +384,94 @@ body {
     .q6 {
         grid-template-columns: 1fr;
         gap: 10px;
+    }
+    .section2 {
+    background: #F5F4FF;
+    padding: 56px 20px 64px;
+}
+
+.section2 h2 {
+    max-width: 820px;
+    margin: 0 auto 44px;
+    text-align: center;
+    font-size: 34px;
+    line-height: 1.25;
+    font-weight: 500;
+    color: #2b2b30;
+}
+
+.w1 {
+    max-width: 1160px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.w2 img {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: auto;
+}
+
+.w3 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 520px;
+}
+
+.w4,
+.w7 {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #3a3a40;
+}
+
+.w5 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.w6 {
+    background: white;
+    border-radius: 18px;
+    padding: 20px 18px;
+    font-size: 13px;
+    line-height: 1.45;
+    color: #6c6a7a;
+    box-shadow: 0 6px 20px rgba(91, 70, 246, 0.04);
+}
+
+    .section2 {
+        padding: 36px 15px 44px;
+    }
+
+    .section2 h2 {
+        font-size: 22px;
+        margin-bottom: 24px;
+    }
+
+    .w1 {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .w3 {
+        max-width: 100%;
+    }
+
+    .w4,
+    .w7 {
+        font-size: 14px;
+    }
+
+    .w5 {
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
 }
