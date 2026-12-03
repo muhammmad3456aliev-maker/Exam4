@@ -790,9 +790,42 @@ body {
     max-width: 450px;
     height: auto;
 }
+.y1 {
+    background: #6D698C;
+    padding: 22px 20px;
+}
 
+.y2 {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
 
+.y3 {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
 
+.y3 span {
+    font-size: 12px;
+    color: #8b8999;
+}
+
+.y4 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.y4 img {
+ 
+    width: 30px;
+    height: 30px;
+}
 @media (max-width: 500px) {
     .he {
         align-items: center;
@@ -1140,5 +1173,19 @@ body {
     .i8 img {
         max-width: 300px;
         margin: auto;
+    }
+    .y2 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .y3 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .y4 {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 }
