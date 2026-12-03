@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.he {
+   
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+.left img {
+    width: 120px;
+    height: auto;
+}
+
+.left p {
+    color: #D2D0E1;
+    font-size: 12px;
+    line-height: 1.4;
+}
+.solid{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 20px;
+    border-bottom: 1px solid lightgray;
+}
+.right {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.right img {
+ width: 15px;
+  border: 1px solid lightgray;
+  padding: 10px 10px;
+  border-radius: 10px;
+}
+.button{
+    align-items: center;
+    gap: 20px;
+    display: flex;
+}
+.button button{
+    border: none;
+    border-top-right-radius: 10px ;
+    border-bottom-right-radius: 10px ;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 35px;
+    color: white;
+    background: #2DBC7C;
+    padding: 15px 25px;
+}
+.button img{
+  width: 13px;
+}
+
+.botton {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.botton p{
+    font-weight: 100;
+    color: #3c3c3d;
+    font-size: smaller
+}
+.botton .blue{
+    color: blue;
+}
+.mobile {
+    display: none;
+}
+@media (max-width: 500px) {
+      .he {
+        align-items: center;
+        gap: 100px;
+        padding-top: 4px;
+  }
+.left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+  }
+
+  .left p,
+  .left span,
+  .left div:not(:first-child) {
+    margin-left: 6px;
+    font-size: 11px;
+    line-height: 1.25;
+    position: relative;
+    z-index: 2;
+  }
+
+  .solid {
+    align-items: flex-start;
+  }
+
+  .mobile {
+   display: flex;
+   
+    gap: 6px;
+    margin-left: auto;
+  }
+  .left img{
+    width: 100px;
+  }
+  .left p{
+    align-items: center;
+    font-size: x-small;
+  }
+    .right,
+    .button,
+    .botton {
+        display: none;
+    }
+
+    .mobile button {
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        font-size: 20px;
+    }
+
+    .call {
+        background: #27b97a;
+        border-top-left-radius: 30px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .menu {
+        background: #fbd03b;
+        color: #222;
+      border-top-right-radius: 30px;
+      border-bottom-left-radius: 10px;
+    }
+
+    .call img {
+        width: 15px;
+    }
+}
+
+
